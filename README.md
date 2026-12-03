@@ -78,12 +78,30 @@ From the repository root:
 
 [N1 Package Management Answers](set1/n1-setup/N1_answers.docx)
 
+
 ## Set 2 Activities
 
-N4: Basic HTTP Server
+### N4 — Basic HTTP Server
 
-N5: REST-style API
+Created a Node.js HTTP server with Home, About, Contact, and 404 pages.
 
-N6: Middleware and API Testing
+- [Source Code and Documentation](set2/n4-server/)
+- [Screenshots](set2/n4-server/screenshots/)
+- Run: `node set2/n4-server/server.js`
 
-Set 2 activities will be added after implementation.
+### N5 — REST-style API
+
+Created a student REST API supporting GET, POST, PUT, and DELETE.
+
+- [Source Code and Documentation](set2/n5-api/)
+- [Screenshots](set2/n5-api/screenshots/)
+- Run: `node set2/n5-api/server.js`
+
+### N6 — Middleware and API Testing
+
+Added logger and JSON middleware and tested the endpoints using Thunder Client.
+
+- [Source Code and Documentation](set2/n6-middleware/)
+- [Screenshots](set2/n6-middleware/screenshots/)
+- [Written Answers](set2/n6-middleware/N6_answers.docx)
+- Run: `node set2/n6-middleware/server.js`
